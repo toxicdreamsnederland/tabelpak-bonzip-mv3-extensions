@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"/><title>Tabelpak</title>
+<style>body{width:340px;margin:0;padding:14px;font-family:Inter,system-ui,sans-serif;background:#f8fafc;color:#0f172a}
+h1{font-size:16px;margin:0 0 8px} .btn{width:100%;padding:9px;border:0;border-radius:8px;font-weight:700;cursor:pointer;margin-top:6px}
+.p{background:#0284c7;color:#fff} .g{background:#e2e8f0;color:#0f172a}
+#info{font-size:12px;color:#475569;margin:8px 0;background:#fff;padding:8px;border:1px solid #cbd5e1;border-radius:7px}</style>
+</head>
+<body>
+<h1>Tabelpak · Local Table Exporter</h1>
+<div id="info">Click "Scan Page Tables" on any open webpage. 100% local — zero data sent to servers.</div>
+<select id="tblSel" style="width:100%;padding:7px;border-radius:7px;border:1px solid #cbd5e1;display:none"></select>
+<button class="btn p" id="btnScan">1. Scan Visible Tables on Tab</button>
+<button class="btn g" id="btnAppend" style="display:none">Append Page to Batch (Max 20 Pages)</button>
+<button class="btn p" id="btnCsv" style="display:none">Download Clean CSV</button>
+<button class="btn g" id="btnXls" style="display:none">Download Clean Excel (.xls)</button>
+<script src="popup.js"></script>
+</body></html>
