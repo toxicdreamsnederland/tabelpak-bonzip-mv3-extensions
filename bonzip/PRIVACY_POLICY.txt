@@ -1,0 +1,4 @@
+Bonzip Browser Extension Privacy Policy
+
+Bonzip processes all webpage content strictly locally inside your browser using activeTab permission only when you click the extension icon.
+Zero webpage data, zero emails, zero attachments, and zero personal information are ever transmitted to external servers, analytics, or third parties.
