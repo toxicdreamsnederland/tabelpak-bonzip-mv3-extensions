@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"/><title>Bonzip</title>
+<style>body{width:350px;margin:0;padding:14px;font-family:Inter,system-ui,sans-serif;background:#fafaf9;color:#1c1917}
+h1{font-size:16px;margin:0 0 8px}.btn{width:100%;padding:9px;border:0;border-radius:8px;font-weight:700;cursor:pointer;margin-top:8px;background:#15803d;color:#fff}
+#list{max-height:200px;overflow:auto;font-size:12px;background:#fff;border:1px solid #d6d3d1;border-radius:8px;padding:8px;margin-top:8px}</style>
+</head>
+<body>
+<h1>Bonzip · Zero-OAuth Invoice PDF Zipper</h1>
+<p style="font-size:12px;color:#57534e;margin:0 0 8px">Open your Gmail or Outlook search (e.g. <code>has:attachment filename:pdf</code>). Up to 40 visible PDF links are fetched locally in your session and zipped without touching any server.</p>
+<button class="btn" id="btnScan">1. Detect PDF Invoice Links in Active Tab</button>
+<div id="list">Waiting for scan...</div>
+<button class="btn" id="btnZip" style="display:none;background:#0f172a">2. Bundle Selected PDFs into 1 ZIP</button>
+<script src="popup.js"></script>
+</body></html>
