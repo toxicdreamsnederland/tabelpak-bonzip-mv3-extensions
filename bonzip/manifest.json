@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Bonzip — Local Gmail & Outlook Invoice PDF Batch ZIP",
+  "version": "1.0.0",
+  "description": "Collect visible PDF invoice attachments from your open webmail tab and pack up to 40 PDFs locally into one cleanly renamed ZIP — ZERO OAuth, ZERO server uploads.",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Bonzip — Local Invoice PDF ZIP"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "bonzip@bonzip.app",
+      "strict_min_version": "121.0"
+    }
+  }
+}
