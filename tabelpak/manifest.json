@@ -1,12 +1,22 @@
 {
   "manifest_version": 3,
   "name": "Tabelpak — HTML Table to Clean Excel & CSV",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "description": "Click any visible web table and export 100% locally to clean Excel (.xls/.csv) with numeric normalization and click-guided multi-page append.",
   "permissions": ["activeTab", "scripting", "storage"],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
   "action": {
     "default_popup": "popup.html",
-    "default_title": "Tabelpak — Export Web Table"
+    "default_title": "Tabelpak — Export Web Table",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
   },
   "browser_specific_settings": {
     "gecko": {
